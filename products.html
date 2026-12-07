@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#173b32">
+  <meta name="description" content="Browse furniture, plastic products, fibre products, and home essentials at Maa Ambe Furniture.">
+  <title>Products | Maa Ambe Furniture</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css"><script src="app.js" defer></script>
+</head>
+<body>
+  <div class="announcement">Furniture for every corner of your home <span>·</span> Personal service, always</div>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">MA</span><span class="brand-copy"><strong>Maa Ambe</strong><small>FURNITURE & HOME</small></span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav"><a href="index.html">Home</a><a class="active" href="products.html">Products</a><a href="about.html">About us</a><a class="nav-cta" href="#catalog">Explore collection <span>↗</span></a></nav>
+  </header>
+  <main>
+    <section class="catalog-hero section-wrap">
+      <div><p class="eyebrow"><span class="eyebrow-line"></span> THE MA AAMBE COLLECTION</p><h1>Find your next<br><em>favourite.</em></h1><p class="hero-description">Furniture, useful home pieces, and everyday essentials—all in one place.</p></div>
+      <div class="catalog-hero-image"><img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1000&q=85" alt="Carefully styled living room furniture"></div>
+    </section>
+    <section class="catalog-section section-wrap" id="catalog">
+      <div class="catalog-top"><div><p class="eyebrow">MADE FOR YOUR HOME</p><h2>Explore the collection</h2><p class="catalog-count" id="catalog-count">Browse our featured products</p></div>
+        <label class="search-box"><span>⌕</span><input type="search" id="product-search" placeholder="Search products..." aria-label="Search products"></label>
+      </div>
+      <div class="catalog-controls"><div class="filter-list" id="category-filters" aria-label="Filter by category"></div><label class="sort-control">Sort by <select id="sort-products" aria-label="Sort products"><option value="featured">Featured</option><option value="price-low">Price: low to high</option><option value="price-high">Price: high to low</option><option value="name">Name: A to Z</option></select></label></div>
+      <div class="product-grid catalog-grid" id="all-products" aria-live="polite"></div>
+      <div class="empty-state" id="empty-state" hidden><span>⌕</span><h3>No products found</h3><p>Try a different search or category.</p><button class="button button-dark" id="clear-filters">Clear filters</button></div>
+    </section>
+    <section class="catalog-help"><div class="section-wrap help-inner"><div><p class="eyebrow">NEED A LITTLE HELP?</p><h2>Not sure what fits?</h2><p>Ask us about sizes, materials, availability, and pricing.</p></div><a class="button button-light" data-whatsapp-link href="#" target="_blank" rel="noopener">Enquire on WhatsApp <span>↗</span></a></div></section>
+  </main>
+  <footer class="site-footer"><a class="brand brand-footer" href="index.html"><span class="brand-mark">MA</span><span class="brand-copy"><strong>Maa Ambe</strong><small>FURNITURE & HOME</small></span></a><p>Make room for living.</p><div class="footer-links"><a href="products.html">Products</a><a href="about.html">About us</a><a data-whatsapp-link href="#" target="_blank" rel="noopener">WhatsApp</a></div><small class="copyright">© <span data-year></span> Maa Ambe Furniture</small></footer>
+</body>
+</html>
